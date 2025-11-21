@@ -1,0 +1,4 @@
+train: C:/Users/hamma/Python/Rats/data/yolo/images/train
+val: C:/Users/hamma/Python/Rats/data/yolo/images/val
+nc: 1
+names: ['rat']
